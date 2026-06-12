@@ -47,8 +47,7 @@ by section instead.
 
 ## Day-to-day use
 
-Talk to your agent: *"add my new internship at X"*, *"tighten the
-bullets on the Y entry"*, *"run a bullet polish pass"*. Or edit
+Talk to your agent (see the prompt cookbook below), or edit
 `resume.typ` directly — the content area is plain and well-commented.
 
 ```bash
@@ -60,6 +59,55 @@ just archive    # list past builds
 
 The PDF at the repo root is always the current one — that's the file
 you attach to applications.
+
+## Prompt cookbook
+
+Copy-paste starters for an agent running in this repo. They work as-is;
+add specifics where the brackets are.
+
+**Understand the setup**
+
+> Read AGENTS.md and explain how this template works and how I should
+> use it day to day.
+
+**First load (one-time import)**
+
+> Read AGENTS.md and run the first-load workflow. My current resume is
+> in reference/.
+
+**Add a new role**
+
+> Add a new entry to Professional Experience: [company], [city],
+> [title], [dates]. Here's what I did there: [notes]. Draft 3 bullets
+> following the bullet rules in AGENTS.md, then build and show me.
+
+**Update an existing entry**
+
+> Update my [company] entry: [what changed — new title, end date,
+> accomplishment]. Don't touch anything else, then rebuild.
+
+**Polish the bullets**
+
+> Run the bullet polish workflow from AGENTS.md and report which
+> bullets you changed and why.
+
+**Tailor for a posting**
+
+> Here's a job posting: [paste]. Suggest wording changes to my existing
+> bullets and skills ordering that better match it — without inventing
+> or exaggerating anything. Show me the diff before applying.
+
+**Fix an overflow**
+
+> The build shows the red overflow banner. Recommend the lowest-value
+> content to cut or condense so it fits one page, and show me the
+> options before editing.
+
+**Sanity-check before sending**
+
+> Rebuild, then review the PDF against the conventions in AGENTS.md and
+> against reference/ for factual drift. Tell me anything that looks
+> off; change nothing.
 
 ## What you should know
 
